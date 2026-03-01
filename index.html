@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--CSS bootsrab file-->
+    <link rel="stylesheet" href="./Css/bootstrap.min.css">
+    <!--icons file-->
+    <link rel="stylesheet" href="./Css/all.min.css">
+    <!-- main  file-->
+    <link rel="stylesheet" href="./Css/style.css">
+
+
+</head>
+
+<body>
+    <main>
+        <section class="page-1">
+
+            <div class="container">
+
+                <div class="quote-box py-4 my-5 jutify-content-center align-items: center">
+                    <h1>Quote of the day</h1>
+                    <p>Press the button below to recive a random quote!</p>
+                    <button class="btn" id="quote btn">New Quote
+
+                    </button>
+                    <div class="quote box" id="quotebox">
+                        <p class="quote-text" id="text">The best and most beutiful things in the world cannot be seen or
+                            even touched - they must be felt with the heart.</p>
+                        <p class="quote-author" id="author">~Helen Keller~</p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+    </main>
+    </section>
+
+
+    <!-- <section>
+
+        <div class="container">
+            <div class="row py-5 g-2 jutify-content-center">
+                <div class="card col-sm-8 col md-5 col-lg-4 col-xl-3 col-xxl-3">
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="container">
+
+            <div class="card">
+                <img src="./Assist/5.jpg" alt="">
+                <div class="title">Dubai</div>
+            </div>
+
+            <div class="card">
+                <img src="./Assist/7.jpg" alt="">
+                <div class="title">Bairoot</div>
+            </div>
+
+            <div class="card">
+                <img src="./Assist/8.jpg" alt="">
+                <div class="title">Italy</div>
+            </div>
+
+            <div class="card">
+                <img src="./Assist/hefa.jpg" alt="">
+                <div class="title">Morocoo</div>
+            </div>
+            <div class="card">
+                <img src="./Assist/4 (1).jpg" alt="">
+                <div class="title">SunRise</div>
+            </div>
+            <div class="card">
+                <img src="./Assist/9.jpg" alt="">
+                <div class="title">Suq</div>
+            </div>
+
+
+        </div>
+    </section> -->
+
+
+    <div class="container">
+        <div class="row">
+            <div class="card col-sm-8 col md-5 col-lg-4 col-xl-3 col-xxl-3">
+
+            </div>
+
+
+
+            <div class="gallery">
+
+                <div class="card" onclick="openModal(0)">
+                    <img src="./Assist/4 (1).jpg">
+                    <button class="title">Sunset</button>
+                </div>
+
+                <div class="card" onclick="openModal(1)">
+                    <img src="./Assist/5.jpg">
+                    <button class="title">Dubai</button>
+                </div>
+
+                <div class="card" onclick="openModal(2)">
+                    <img src="./Assist/7.jpg">
+                    <button class="title">Bairoot</button>
+                </div>
+                <div class="card" onclick="openModal(2)">
+                    <img src="./Assist/8.jpg">
+                    <button class="title">Italy</button>
+                </div>
+                <div class="card" onclick="openModal(2)">
+                    <img src="./Assist/hefa.jpg">
+                    <button class="title">Morocoo</button>
+                </div>
+                <div class="card" onclick="openModal(2)">
+                    <img src="./Assist/9.jpg">
+                    <button class="title">Eygept</button>
+                </div>
+
+            </div>
+
+            <!--Modal-->
+            <div class="modal" id="modal">
+                <span class="close" onclick="closeModal()">✖</span>
+                <span class="prev" onclick="changeSlide(-1)">❮</span>
+                <img class="modal-content" id="modalImg">
+                <span class="next" onclick="changeSlide(1)">❯</span>
+            </div>
+
+            <div class="viewer" id="viewer"
+                style="display:none; justify-content:center; align-items:center; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8);">
+                <span class="arrow left" id="prev">&#10094;</span>
+                <img id="hiddenImage" src="./img/FkY0WR7WIAAfWf7.jpg" style="max-width:400px; max-height:80%;">
+                <span class="arrow right" id="next">&#10095;</span>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+
+
+    <script src="./JS/main.js"></script>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/all.min.js"></script>
+
+
+
+
+
+
+</body>
+
+</html>
+
+
+
+<!-- <div class="container">
+
+  <div class="card">
+    <input type="checkbox" id="card1">
+    <label for="card1" class="title">Palastain</label>
+    <img src="images/palestine.jpg" alt="">
+  </div>
+
+</div> -->
